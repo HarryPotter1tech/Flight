@@ -1,0 +1,3 @@
+[submodule "depthnet"]
+	path = depthnet
+	url = git@github.com:HarryPotter1tech/Flight-Depth.git
